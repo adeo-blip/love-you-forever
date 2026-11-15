@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-15",
+  "title": "Four women we remember with love",
+  "intro": "Today we remember four women from Abruzzo, Sicily and Calabria. We share only what trusted sources have told us, and we hold them in our thoughts with gratitude.",
+  "women": [
+    {
+      "slug": "rita-iacobucci-pratola-peligna",
+      "name": "Rita Iacobucci",
+      "age": 71,
+      "town": "Pratola Peligna",
+      "region": "Abruzzo",
+      "tribute": ["Rita Iacobucci was 71 years old and lived in Pratola Peligna, in the province of L'Aquila. She is in our thoughts."],
+      "sources": [
+        {"label": "ANSA (Italian)", "url": "https://www.ansa.it/abruzzo/notizie/2026/11/14/investita-da-camion-appena-uscita-di-casa-donna-muore-a-pratola-peligna_6f30b23f-53bc-4d12-99e1-c701f1885379.html"},
+        {"label": "News Town L'Aquila (Italian)", "url": "https://news-town.it/2026/11/14/cronaca/pratola-peligna-investita-mentre-attraversava-la-strada-muore-una-donna-di-71-anni/"}
+      ]
+    },
+    {
+      "slug": "stephania-grech-modica",
+      "name": "Stephania Grech",
+      "age": 55,
+      "town": "Modica",
+      "region": "Sicily",
+      "tribute": ["Stephania Grech was 55 years old and came from Malta. She is in our thoughts."],
+      "sources": [
+        {"label": "Quotidiano di Ragusa (Italian)", "url": "https://www.quotidianodiragusa.it/2026/11/15/cronaca/incidente-maganuco-stephania-grech-vittima/"}
+      ]
+    },
+    {
+      "slug": "woman-from-san-fili-82",
+      "name": "A woman from San Fili",
+      "age": 82,
+      "town": "San Fili",
+      "region": "Calabria",
+      "tribute": ["She was 82 years old. She is in our thoughts."],
+      "sources": [
+        {"label": "Il Crotonese (Italian)", "url": "https://www.ilcrotonese.it/2026/11/14/tragedia-a-san-fili-cinque-morti-nel-grave-incidente-sulla-ss107/1742137"}
+      ]
+    },
+    {
+      "slug": "woman-from-san-fili-44",
+      "name": "A woman from San Fili",
+      "age": 44,
+      "town": "San Fili",
+      "region": "Calabria",
+      "tribute": ["She was 44 years old. She is in our thoughts."],
+      "sources": [
+        {"label": "Calabria 7 (Italian)", "url": "https://calabria7.news/cronaca/incidente-mortale-a-san-fili-sale-a-cinque-il-numero-delle-vittime-non-ce-lha-fatta-la-donna-trasferita-allannunziata/"}
+      ]
+    }
+  ]
+}
