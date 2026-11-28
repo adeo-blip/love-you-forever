@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-21",
+  "title": "Three women we remember with love",
+  "intro": "Today we remember three women from Lombardy, Lazio and Trentino. We share only what trusted sources have told us, and we hold them in our thoughts with gratitude.",
+  "women": [
+    {"slug":"debora-savoia-roncoferraro-32","name":"Debora Savoia","age":32,"town":"San Benedetto Po","region":"Lombardy","tribute":["Debora Savoia was 32 years old and lived in San Benedetto Po, in the province of Mantua. She is in our thoughts."],"sources":[{"label":"Fanpage (Italian)","url":"https://www.fanpage.it/milano/scontro-frontale-tra-unauto-e-un-rit-a-roncofferraro-e-morta-la-32enne-debora-savoia/"}]},
+    {"slug":"woman-from-rome-tor-vergata-52","name":"A woman from Rome","age":52,"town":"Rome","region":"Lazio","tribute":["She was 52 years old and lived in Rome. She is in our thoughts."],"sources":[{"label":"La Notizia Oggi (Italian)","url":"https://www.lanotiziaoggi.it/62814/tor-vergata-lite-tra-famiglie-finisce-nel-sangue-donna-di-52-anni-uccisa-a-coltellate-fermata-la-presunta-responsabile/"}]},
+    {"slug":"woman-from-trentino-56","name":"A woman from Trentino","age":56,"town":"Trentino","region":"Trentino-Alto Adige","tribute":["She was 56 years old. She is in our thoughts."],"sources":[{"label":"ANSA (Italian)","url":"https://www.ansa.it/trentino/notizie/2026/11/20/muore-in-ospedale-a-due-giorni-di-distanza-dallincidente_cdd2d84a-e19c-4850-85dd-2ca256f2cae1.html"}]}
+  ]
+}

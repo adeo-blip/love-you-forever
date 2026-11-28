@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-19",
+  "title": "Three women we remember with love",
+  "intro": "Today we remember three women and girls from Emilia-Romagna, Lombardy and Campania. We share only what trusted sources have told us, and we hold them in our thoughts with gratitude.",
+  "women": [
+    {"slug":"girl-from-ambrogio-di-copparo-12","name":"A girl from Ambrogio di Copparo","age":12,"town":"Ambrogio di Copparo","region":"Emilia-Romagna","tribute":["She was 12 years old. She is in our thoughts."],"sources":[{"label":"Il Resto del Carlino (Italian)","url":"https://www.ilrestodelcarlino.it/bologna/cronaca/tamponamento-a1-jvwzvhcv"}]},
+    {"slug":"woman-from-varese-59","name":"A woman from Varese","age":59,"town":"Varese","region":"Lombardy","tribute":["She was 59 years old and worked with a family-run cleaning company. She is in our thoughts."],"sources":[{"label":"Il Giorno (Italian)","url":"https://www.ilgiorno.it/varese/cronaca/infortunio-donna-pulizie-morte-palazzo-via-staurenghi-varese-emkhw408"}]},
+    {"slug":"woman-from-pagani-62","name":"A woman from Pagani","age":62,"town":"Pagani","region":"Campania","tribute":["She was 62 years old. She is in our thoughts."],"sources":[{"label":"In Prima News (Italian)","url":"https://www.inprimanews.it/fatti/pagani-donna-di-62-anni-trovata-morta-in-casa-indagini-66617.html"}]}
+  ]
+}

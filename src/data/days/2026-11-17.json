@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-17",
+  "title": "Two women we remember with love",
+  "intro": "Today we remember two women from Italy. We share only what is known of them, and we keep them in our thoughts with respect.",
+  "women": [
+    {
+      "slug": "liliana-negrini-medicina",
+      "name": "Liliana Negrini",
+      "age": 89,
+      "town": "Medicina",
+      "region": "Emilia-Romagna",
+      "tribute": [
+        "Liliana Negrini, 89, lived in Medicina, in the Bologna area. She was a mother, and her children live in Bologna.",
+        "She is remembered in our thoughts, and her family is held with care."
+      ],
+      "sources": [
+        { "label": "Il Resto del Carlino (Italian)", "url": "https://www.ilrestodelcarlino.it/bologna/cronaca/esce-per-fare-delle-compere-79870610" },
+        { "label": "BolognaToday (Italian)", "url": "https://www.bolognatoday.it/cronaca/incidente-stradale/medicina-morta-liliana-negrini-investita.html" }
+      ]
+    },
+    {
+      "slug": "a-woman-from-colognola-ai-colli",
+      "name": "A woman from Colognola ai Colli",
+      "age": 30,
+      "town": "Colognola ai Colli",
+      "region": "Veneto",
+      "tribute": [
+        "A woman of about 30 from the Verona area is in our thoughts today."
+      ],
+      "sources": [
+        { "label": "Daily Verona Network (Italian)", "url": "https://daily.veronanetwork.it/cronaca/investita-e-uccisa-una-30enne-incidente-mortale-a-colognola-ai-colli/" },
+        { "label": "il Dolomiti (Italian)", "url": "https://www.ildolomiti.it/cronaca/2026/incidente-mortale-colognola-colli-verona-ragazza-investita" }
+      ]
+    }
+  ]
+}

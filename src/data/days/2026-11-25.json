@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-25",
+  "title": "A woman we remember with love",
+  "intro": "Today we remember one young woman from Emilia-Romagna. We share only what trusted sources have told us, and we hold her in our thoughts with gratitude.",
+  "women": [
+    {
+      "slug": "simona-tortorelli-27",
+      "name": "Simona Tortorelli",
+      "age": 27,
+      "town": "Parma",
+      "region": "Emilia-Romagna",
+      "tribute": ["Simona was 27 years old and from Parma. She worked as a midwife. She is in our thoughts."],
+      "example": "Her work as a midwife shows the world what it means to care for new life.",
+      "sources": [{"label": "Today (Italian)", "url": "https://www.today.it/cronaca/simona-tortorelli-morta-investita-bus-parma.html"}]
+    }
+  ]
+}

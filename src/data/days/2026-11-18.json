@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-18",
+  "title": "Three women we remember with love",
+  "intro": "Today we remember three women from Campania, Lombardy and Umbria. We share only what trusted sources have told us, and we hold them in our thoughts with gratitude.",
+  "women": [
+    {"slug":"woman-from-castel-san-giorgio-88","name":"A woman from Castel San Giorgio","age":88,"town":"Castel San Giorgio","region":"Campania","tribute":["She was 88 years old. She is in our thoughts."],"sources":[{"label":"ANSA (Italian)","url":"https://www.ansa.it/sito/notizie/cronaca/2026/11/17/88enne-trovata-morta-in-casa-nel-salernitano-si-sospetta-un-omicidio_6a6e2ceb-064e-456e-9c2c-42fc465bd985.html"}]},
+    {"slug":"woman-from-bossico-61","name":"A woman from Bossico","age":61,"town":"Bossico","region":"Lombardy","tribute":["She was 61 years old. She is in our thoughts."],"sources":[{"label":"Montagne e Paesi (Italian)","url":"https://www.montagneepaesi.com/tragedia-a-bossico-donna-trovata-morta-in-casa-il-marito-chiama-il-112-e-confessa-di-averla-soffocata/"}]},
+    {"slug":"woman-from-promano-77","name":"A woman from Promano","age":77,"town":"Promano, Città di Castello","region":"Umbria","tribute":["She was 77 years old. She is in our thoughts."],"sources":[{"label":"Quotidiano dell'Umbria (Italian)","url":"https://www.quotidianodellumbria.it/attualita/promano-proietti-vicini-alla-famiglia-della-77enne-investita-e-uccisa/"}]}
+  ]
+}

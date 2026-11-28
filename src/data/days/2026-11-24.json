@@ -1,0 +1,9 @@
+{
+  "date": "2026-11-24",
+  "title": "Two women we remember with love",
+  "intro": "Today we remember two women, one from Lombardy and one from the Marche. We share only what trusted sources have told us, and we hold them in our thoughts with gratitude.",
+  "women": [
+    {"slug":"woman-from-imbersago-50","name":"A woman from Imbersago","age":50,"town":"Imbersago","region":"Lombardy","tribute":["She was 50 years old. She is in our thoughts."],"sources":[{"label":"Il Giorno (Italian)","url":"https://www.ilgiorno.it/lecco/cronaca/incidente-imbersago-auto-recinzione-d1253a5a"}]},
+    {"slug":"woman-from-arcevia-84","name":"A woman from Arcevia","age":84,"town":"Arcevia","region":"Marche","tribute":["She was 84 years old. She is in our thoughts."],"sources":[{"label":"QuiSenigallia (Italian)","url":"https://www.quisenigallia.it/2026/11/23/anziana-donna-muore-ad-arcevia-nellauto-finita-fuori-dalla-carreggiata"}]}
+  ]
+}
