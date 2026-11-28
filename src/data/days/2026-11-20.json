@@ -1,0 +1,9 @@
+{
+  "date": "2026-11-20",
+  "title": "Two women we remember with love",
+  "intro": "Today we remember a girl from Emilia-Romagna and a woman from Friuli Venezia Giulia. We share only what trusted sources have told us, and we hold them in our thoughts with gratitude.",
+  "women": [
+    {"slug":"rachel-from-copparo-12","name":"Rachel","age":12,"town":"Copparo","region":"Emilia-Romagna","tribute":["She was 12 years old. She is in our thoughts."],"sources":[{"label":"Il Resto del Carlino (Italian)","url":"https://www.ilrestodelcarlino.it/bologna/cronaca/tamponamento-a1-morta-seconda-bambina-rpgrotbv"}]},
+    {"slug":"woman-from-martignacco-78","name":"A woman from Martignacco","age":78,"town":"Martignacco","region":"Friuli Venezia Giulia","tribute":["She was 78 years old. She is in our thoughts."],"sources":[{"label":"ANSA (Italian)","url":"https://www.ansa.it/friuliveneziagiulia/notizie/2026/11/19/esce-di-strada-con-lauto-muore-una-78enne-in-friuli_e78ad86b-5abb-4fe3-902f-4855298580c6.html"}]}
+  ]
+}

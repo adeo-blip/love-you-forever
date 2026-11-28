@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-23",
+  "title": "Two women we remember with love",
+  "intro": "Today we remember two women, one from Friuli Venezia Giulia and one from Puglia. Their tributes use only what trusted sources have shared, and we keep their memory in the light with gratitude.",
+  "women": [
+    {
+      "slug": "emanuela-shahini-prata-di-pordenone",
+      "name": "Emanuela Shahini",
+      "age": 31,
+      "town": "Prata di Pordenone",
+      "region": "Friuli Venezia Giulia",
+      "tribute": [
+        "Emanuela Shahini, 31, was a mother of two from Prata di Pordenone. Her children and everyone who loved her are in our thoughts."
+      ],
+      "sources": [
+        { "label": "ANSA (Italian)", "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/22/auto-esce-di-strada-morta-una-donna-feriti-tre-bambini_4a035c11-2cd3-4ed0-9ae2-22ebdcebfc50.html" },
+        { "label": "Pordenone Today (Italian)", "url": "https://www.pordenonetoday.it/cronaca/chi-era-emanuela-shahini-morta-incidente-stradale-prata.html" }
+      ]
+    },
+    {
+      "slug": "a-woman-from-ostuni",
+      "name": "A woman from Ostuni",
+      "age": 76,
+      "town": "Ostuni",
+      "region": "Puglia",
+      "tribute": [
+        "She was 76 and from Ostuni, and she is in our thoughts."
+      ],
+      "sources": [
+        { "label": "Senza Colonne News (Italian)", "url": "https://www.senzacolonnenews.it/cronaca/item/ostuni-scontro-tra-auto-e-moto-muore-una-donna-di-76-anni-gravissime-altre-due-persone.html" },
+        { "label": "Ostuni Notizie (Italian)", "url": "https://ostuninotizie.it/cronaca/incidente-mortale-ostuni-torre-pozzelle-donna-deceduta/" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-28",
+  "title": "Two women we remember with love",
+  "intro": "Today we remember two women, one from Veneto and one from Sicily. We share only what trusted sources have told us, and we hold them in our thoughts with gratitude.",
+  "women": [
+    {
+      "slug": "franca-maria-mattei-silea",
+      "name": "Franca Maria Mattei",
+      "age": 90,
+      "town": "Lanzago di Silea",
+      "region": "Veneto",
+      "tribute": [
+        "Franca Maria Mattei was 90 years old and lived in Silea, in the province of Treviso. She was born in Pola in 1936. She is in our thoughts."
+      ],
+      "sources": [
+        {
+          "label": "Tribuna di Treviso (Italian)",
+          "url": "https://tribunatreviso.it/cronaca/morta-incidente-silea-lanzago-anziana-investita-cosa-e-successo-si5sqy67"
+        }
+      ]
+    },
+    {
+      "slug": "federica-parrinelli-valguarnera",
+      "name": "Federica Parrinelli",
+      "age": null,
+      "town": "Valguarnera",
+      "region": "Sicily",
+      "tribute": [
+        "Federica Parrinelli was a young woman from Valguarnera, in the province of Enna. She worked at the Sicilia Outlet Village in Dittaino. She is in our thoughts."
+      ],
+      "sources": [
+        {
+          "label": "Giornale Centro Sicilia (Italian)",
+          "url": "https://www.giornalecentrosicilia.it/2026/11/28/enna-incidente-stradale-sulla-sp-4-morta-una-23enne-di-valguarnera/"
+        }
+      ]
+    }
+  ]
+}

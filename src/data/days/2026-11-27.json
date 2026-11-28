@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-27",
+  "title": "A young woman we remember with love",
+  "intro": "Today we remember one young woman from Tuscany. We share only what trusted sources have told us, and we hold her in our thoughts with gratitude.",
+  "women": [
+    {
+      "slug": "ionela-miruna-girneata-23",
+      "name": "Ionela Miruna Girneata",
+      "age": 23,
+      "town": "Ponte Buggianese",
+      "region": "Tuscany",
+      "tribute": ["Ionela was 23 years old and from Ponte Buggianese. She is in our thoughts."],
+      "sources": [{"label": "La Nazione (Italian)", "url": "https://www.lanazione.it/firenze/cronaca/femminicidio-suicidio-pescia-ts72ge6l"}]
+    }
+  ]
+}
