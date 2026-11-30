@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-30",
+  "title": "One woman we remember with love",
+  "intro": "Today we remember one woman from Lombardy. We share only what trusted sources have told us, and we hold her in our thoughts with gratitude.",
+  "women": [
+    {
+      "slug": "valentina-lorini-rivolta-d-adda",
+      "name": "Valentina Lorini",
+      "age": 37,
+      "town": "Rivolta d'Adda",
+      "region": "Lombardy",
+      "tribute": ["Valentina Lorini was 37 years old and lived in Rivolta d'Adda, in the province of Cremona. She was a mother to a little girl, and she is in our thoughts."],
+      "sources": [{"label": "Fanpage (Italian)", "url": "https://www.fanpage.it/milano/valentina-lorini-muore-a-37-anni-dopo-aver-fatto-da-scudo-alla-figlia-caduta-dal-trattore-a-rivolta-dadda/"}]
+    }
+  ]
+}
