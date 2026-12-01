@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-29",
+  "title": "Three women we remember with love",
+  "intro": "Today we remember three women from Calabria, Piedmont and Lazio. We share only what trusted sources have told us, and we hold them in our thoughts with gratitude.",
+  "women": [
+    {
+      "slug": "a-woman-from-corigliano-rossano",
+      "name": "A woman from Corigliano-Rossano",
+      "age": null,
+      "town": "Corigliano-Rossano",
+      "region": "Calabria",
+      "tribute": ["She is in our thoughts."],
+      "sources": [{"label": "Blasting News (Italian)", "url": "https://it.blastingnews.com/cronaca/2026/11/donna-investita-e-uccisa-sulla-statale-106-004212565.html"}]
+    },
+    {
+      "slug": "a-woman-from-the-turin-area",
+      "name": "A woman from the Turin area",
+      "age": 87,
+      "town": "Turin area",
+      "region": "Piedmont",
+      "tribute": ["She was 87 years old and is in our thoughts."],
+      "sources": [{"label": "Newsbiella (Italian)", "url": "https://newsbiella.it/2026/11/28/leggi-notizia/argomenti/cronaca-dal-nord-ovest/articolo/tragedia-sulla-strada-coppia-di-anziani-muore-in-un-incidente.html"}]
+    },
+    {
+      "slug": "a-woman-from-rome",
+      "name": "A woman from Rome",
+      "age": null,
+      "town": "Rome",
+      "region": "Lazio",
+      "tribute": ["She is in our thoughts."],
+      "sources": [{"label": "RomaIT (Italian)", "url": "https://www.romait.it/roma-prima-porta-giallo-donna-morta-via-tiberina.html"}]
+    }
+  ]
+}
