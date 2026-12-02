@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-01",
+  "title": "Three women we remember with love",
+  "intro": "Today we remember three women from Piedmont and Friuli-Venezia Giulia. We share only what trusted sources have told us, and we hold each of them in our thoughts with gratitude.",
+  "women": [
+    {
+      "slug": "irina-spinetta-marengo-alessandria",
+      "name": "Irina",
+      "age": 15,
+      "town": "Spinetta Marengo, Alessandria",
+      "region": "Piedmont",
+      "tribute": [
+        "Irina was 15 years old and lived in Spinetta Marengo, in the province of Alessandria. She is in our thoughts."
+      ],
+      "sources": [
+        { "label": "Alessandria News (Italian)", "url": "https://alessandrianews.ilpiccolo.net/2026/11/30/alessandria-morta-irina-la-15enne-investita-sulle-strisce-era-in-visita-alla-nonna/" }
+      ]
+    },
+    {
+      "slug": "denis-deslizzi-orsaria-premariacco",
+      "name": "Denis Deslizzi",
+      "age": 74,
+      "town": "Orsaria, Premariacco",
+      "region": "Friuli-Venezia Giulia",
+      "tribute": [
+        "Denis Deslizzi was 74 years old and came from Orsaria, a village in the municipality of Premariacco, in the province of Udine, where she still lived.",
+        "Her son remembers her as the most energetic person in the family. Her mayor described her as very active in her community and well integrated in village life.",
+        "Her husband, her children and her village keep her in their thoughts."
+      ],
+      "example": "Her energy and her place in village life show how much one person can bring to a whole community.",
+      "sources": [
+        { "label": "Messaggero Veneto (Italian)", "url": "https://www.messaggeroveneto.it/cronaca/incidente-frontale-auto-premariacco-morte-due-donne-d2mxaaw8" },
+        { "label": "Nordest24 (Italian)", "url": "https://www.nordest24.it/premariacco-frontale-due-donne-morte-provinciale-14-bis" }
+      ]
+    },
+    {
+      "slug": "maria-fernanda-sanchez-quintero-udine",
+      "name": "Maria Fernanda Sanchez Quintero",
+      "age": 60,
+      "town": "Udine",
+      "region": "Friuli-Venezia Giulia",
+      "tribute": [
+        "Maria Fernanda Sanchez Quintero was 60 years old and lived in Udine. She is in our thoughts."
+      ],
+      "sources": [
+        { "label": "Messaggero Veneto (Italian)", "url": "https://www.messaggeroveneto.it/cronaca/incidente-frontale-auto-premariacco-morte-due-donne-d2mxaaw8" },
+        { "label": "Nordest24 (Italian)", "url": "https://www.nordest24.it/premariacco-frontale-due-donne-morte-provinciale-14-bis" }
+      ]
+    }
+  ]
+}
