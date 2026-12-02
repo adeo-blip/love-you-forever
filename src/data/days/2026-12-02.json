@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-02",
+  "title": "Two women we remember with love",
+  "intro": "Today we remember two women from Piedmont and Marche. We share only what trusted sources have told us, and we hold each of them in our thoughts with gratitude.",
+  "women": [
+    {
+      "slug": "nicole-benecchio-lusernetta",
+      "name": "Nicole Benecchio",
+      "age": 21,
+      "town": "Lusernetta",
+      "region": "Piedmont",
+      "tribute": [
+        "Nicole Benecchio was 21 years old and came from Lusernetta, in the province of Turin. She worked as a digital entrepreneur for a financial education company. She is in our thoughts."
+      ],
+      "sources": [
+        { "label": "Quotidiano Piemontese (Italian)", "url": "https://www.quotidianopiemontese.it/2026/12/02/nicole-benecchio-ragazza-morta-scontro-lusernetta" }
+      ]
+    },
+    {
+      "slug": "a-woman-from-porto-san-giorgio",
+      "name": "A woman from Porto San Giorgio",
+      "age": 25,
+      "town": "Porto San Giorgio",
+      "region": "Marche",
+      "tribute": [
+        "She was 25 years old, a student who lived in Porto San Giorgio, in the Marche region. She is in our thoughts."
+      ],
+      "sources": [
+        { "label": "ANSA (Italian)", "url": "https://www.ansa.it/marche/notizie/2026/12/02/la-ragazza-trovata-morta-sugli-scogli-e-una-studentessa-25enne-ipotesi-incidente_6ee4e574-035b-4c51-bc2d-6e1d542a62ad.html" }
+      ]
+    }
+  ]
+}
