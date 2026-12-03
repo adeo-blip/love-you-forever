@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-03",
+  "title": "Two women we remember with love",
+  "intro": "Today we remember two women from Trentino-Alto Adige and Lazio. We share only what trusted sources have told us, and we hold each of them in our thoughts.",
+  "women": [
+    {
+      "slug": "a-woman-from-tesimo",
+      "name": "A woman from Tesimo",
+      "age": 19,
+      "town": "Tesimo",
+      "region": "Trentino-Alto Adige",
+      "tribute": [
+        "She was 19 years old. She is in our thoughts."
+      ],
+      "sources": [
+        { "label": "ANSA (Italian)", "url": "https://www.ansa.it/trentino/notizie/2026/12/02/ragazza-19enne-trovata-morta-in-una-stanza-a-tesimo_0b7d6f24-896c-42f1-8a87-5c0bdcc58b2a.html" }
+      ]
+    },
+    {
+      "slug": "elena-giorgi-pofi",
+      "name": "Elena Giorgi",
+      "age": 81,
+      "town": "Pofi",
+      "region": "Lazio",
+      "tribute": [
+        "Elena Giorgi was 81 years old and lived in Pofi, where she was retired. She was well known and respected in her town, and has been described as active, discreet and kind. She is in our thoughts."
+      ],
+      "sources": [
+        { "label": "Frosinone News (Italian)", "url": "https://www.frosinonenews.eu/addio-a-elena-giorgi-muore-la-donna-investita-sulla-casilina-domenica-scorsa/" }
+      ]
+    }
+  ]
+}
