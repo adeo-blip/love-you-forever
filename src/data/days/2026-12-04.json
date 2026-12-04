@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-04",
+  "title": "Three women we remember with love",
+  "intro": "Today we remember three women from Piedmont, Emilia-Romagna and Lazio. We share only what trusted sources have told us, and we hold each of them in our thoughts.",
+  "women": [
+    {
+      "slug": "tiziana-bergese-cherasco",
+      "name": "Tiziana Bergese",
+      "age": 59,
+      "town": "Cherasco",
+      "region": "Piedmont",
+      "tribute": [
+        "Tiziana Bergese was 59 years old and lived with her mother in Bricco de Faule, part of Cherasco.",
+        "People who saw her in daily life describe her as reserved and well liked. The deputy mayor remembered her as a decent and private person, someone he sometimes met for a mid-morning coffee."
+      ],
+      "sources": [
+        {
+          "label": "Targatocn (Italian)",
+          "url": "https://www.targatocn.it/2026/12/04/leggi-notizia/argomenti/cronaca-1/articolo/tangenziale-di-bra-la-vittima-e-tiziana-bergese-il-cordoglio-dellamministrazione-di-cherasco.html"
+        }
+      ]
+    },
+    {
+      "slug": "zohra-raghni-castelnovo-ne-monti",
+      "name": "Zohra Raghni",
+      "age": 69,
+      "town": "Castelnovo ne' Monti",
+      "region": "Emilia-Romagna",
+      "tribute": [
+        "Zohra Raghni was 69 years old. Born in Morocco, she was a mother and lived in Castelnovo ne' Monti. She is in our thoughts."
+      ],
+      "sources": [
+        {
+          "label": "Il Resto del Carlino (Italian)",
+          "url": "https://www.ilrestodelcarlino.it/reggio-emilia/cronaca/donna-muore-in-un-f9b4fecc"
+        }
+      ]
+    },
+    {
+      "slug": "a-woman-from-rome-2026-12-04",
+      "name": "A woman from Rome",
+      "age": 74,
+      "town": "Rome",
+      "region": "Lazio",
+      "tribute": [
+        "She was 74 years old. She is in our thoughts."
+      ],
+      "sources": [
+        {
+          "label": "RomaLife24 (Italian)",
+          "url": "https://www.romalife24.it/cronaca/investita-vicino-alle-strisce-pedonali-muore-una-74enne-ferita-la-27enne-che-era-alla-guida/"
+        }
+      ]
+    }
+  ]
+}
