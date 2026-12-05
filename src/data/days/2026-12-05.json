@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-05",
+  "title": "Two women we remember with love",
+  "intro": "Today we remember two women from Emilia-Romagna and Lombardy. We share only what trusted sources have told us, and we hold each of them in our thoughts.",
+  "women": [
+    {
+      "slug": "a-woman-from-piacenza-2026-12-05",
+      "name": "A woman from Piacenza",
+      "age": 88,
+      "town": "Piacenza",
+      "region": "Emilia-Romagna",
+      "tribute": [
+        "She was 88 years old. She is in our thoughts."
+      ],
+      "sources": [
+        {
+          "label": "Piacenza24 (Italian)",
+          "url": "https://www.piacenza24.eu/travolta-da-unauto-muore-una-donna-di-88-anni/"
+        }
+      ]
+    },
+    {
+      "slug": "a-woman-from-origgio-2026-12-05",
+      "name": "A woman from Origgio",
+      "age": 81,
+      "town": "Origgio",
+      "region": "Lombardy",
+      "tribute": [
+        "She was 81 years old. She is in our thoughts."
+      ],
+      "sources": [
+        {
+          "label": "Il Giorno (Italian)",
+          "url": "https://www.ilgiorno.it/varese/cronaca/incendio-appartamento-origgio-anziana-morta-0d097667"
+        }
+      ]
+    }
+  ]
+}
