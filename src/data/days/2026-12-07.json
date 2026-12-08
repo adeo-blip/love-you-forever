@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-07",
+  "title": "Four women we remember with love",
+  "intro": "Today we remember four women from Milan, Ladispoli and Rome. We use only what published sources have shared about them, and we keep them in our thoughts.",
+  "women": [
+    {
+      "slug": "woman-from-milan-64-2026-12-07",
+      "name": "A woman from Milan",
+      "age": 64,
+      "town": "Milan",
+      "region": "Lombardy",
+      "tribute": [
+        "A woman from Milan, 64, is in our thoughts."
+      ],
+      "sources": [
+        {
+          "label": "Il Giorno (Italian)",
+          "url": "https://www.ilgiorno.it/milano/cronaca/incidente-auto-ribaltata-ef8es70w"
+        }
+      ]
+    },
+    {
+      "slug": "piera-morrone-milan",
+      "name": "Piera Morrone",
+      "age": 79,
+      "town": "Milan",
+      "region": "Lombardy",
+      "tribute": [
+        "Piera Morrone, 79, was originally from Pisa and lived in Milan. She is in our thoughts."
+      ],
+      "sources": [
+        {
+          "label": "Giornale dei Navigli (Italian)",
+          "url": "https://giornaledeinavigli.it/cronaca/milano-incendio-in-un-appartamento-muore-una-donna-a-pochi-giorni-dal-suo-80-compleanno/"
+        }
+      ]
+    },
+    {
+      "slug": "grazia-rascalla-ladispoli",
+      "name": "Grazia Rascallà",
+      "age": 67,
+      "town": "Ladispoli",
+      "region": "Lazio",
+      "tribute": [
+        "Grazia Rascallà, 67, of Ladispoli, was a mother of four and had retired from work. She is in our thoughts."
+      ],
+      "sources": [
+        {
+          "label": "ANSA (Italian)",
+          "url": "https://ansa.it/sito/notizie/cronaca/2026/12/06/accoltellata-da-mio-figlio-chiama-il-112-prima-di-morire_721316df-564a-4e07-b563-7eea46995a95.html"
+        }
+      ]
+    },
+    {
+      "slug": "woman-from-rome-45-2026-12-07",
+      "name": "A woman from Rome",
+      "age": 45,
+      "town": "Rome",
+      "region": "Lazio",
+      "tribute": [
+        "A woman from Rome, 45, is in our thoughts."
+      ],
+      "sources": [
+        {
+          "label": "Fanpage (Italian)",
+          "url": "https://www.fanpage.it/roma/roma-donna-trovata-morta-nel-sottoscala-di-un-palazzo-cercava-riparo-dal-gelo/"
+        }
+      ]
+    }
+  ]
+}
