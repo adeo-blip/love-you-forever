@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-08",
+  "title": "Five women we remember with love",
+  "intro": "Today we remember four women and a baby girl from Sicily, Campania, Emilia-Romagna, Tuscany and Puglia. We use only what published sources have shared, and we keep them in our thoughts.",
+  "women": [
+    {
+      "slug": "angela-asta-scicli",
+      "name": "Angela Asta",
+      "age": 30,
+      "town": "Scicli",
+      "region": "Sicily",
+      "tribute": [
+        "Angela Asta, 30, of Scicli, worked at the deli counter of a supermarket in Donnalucata.",
+        "Customers remember her as cheerful, polite and always ready to help, and many speak of her smile."
+      ],
+      "example": "Her life shows how kindness and a smile in everyday work can stay with the people we meet.",
+      "sources": [
+        {
+          "label": "RagusaOggi (Italian)",
+          "url": "https://www.ragusaoggi.it/scicli-chi-era-angela-asta-il-supermercato-conad-dove-lavorava-chiude-per-lutto/"
+        }
+      ]
+    },
+    {
+      "slug": "baby-girl-from-naples-2026-12-08",
+      "name": "A baby girl from Naples",
+      "age": "7 months",
+      "town": "Naples",
+      "region": "Campania",
+      "tribute": [
+        "A baby girl from Naples, born in May, is in our thoughts."
+      ],
+      "sources": [
+        {
+          "label": "ANSA (Italian)",
+          "url": "https://www.ansa.it/campania/notizie/2026/12/07/morta-a-napoli-la-bimba-nata-a-maggio-con-gravi-problemi-neurologici_b3293cf6-a1e1-4d37-9ecb-9731da4e8878.html"
+        }
+      ]
+    },
+    {
+      "slug": "woman-from-piacenza-50-2026-12-08",
+      "name": "A woman from Piacenza",
+      "age": 50,
+      "town": "Piacenza",
+      "region": "Emilia-Romagna",
+      "tribute": [
+        "A woman from Piacenza, 50, is in our thoughts."
+      ],
+      "sources": [
+        {
+          "label": "Adnkronos (Italian)",
+          "url": "https://www.adnkronos.com/cronaca/donna-morta-piacenza-indagini_4KhmwFsFbEy6fjYKhERa45"
+        }
+      ]
+    },
+    {
+      "slug": "woman-from-scandicci-86-2026-12-08",
+      "name": "A woman from Scandicci",
+      "age": 86,
+      "town": "Scandicci",
+      "region": "Tuscany",
+      "tribute": [
+        "A woman from Scandicci, 86, is in our thoughts."
+      ],
+      "sources": [
+        {
+          "label": "La Nazione (Italian)",
+          "url": "https://www.lanazione.it/firenze/cronaca/incidente-mortale-scandicci-tbas0wsd"
+        }
+      ]
+    },
+    {
+      "slug": "woman-from-san-severo-44-2026-12-08",
+      "name": "A woman from San Severo",
+      "age": 44,
+      "town": "San Severo",
+      "region": "Puglia",
+      "tribute": [
+        "A woman from San Severo, 44, is in our thoughts."
+      ],
+      "sources": [
+        {
+          "label": "Puglia Sera (Italian)",
+          "url": "https://pugliasera.it/2026/12/07/san-severo-donna-di-44-anni-precipita-dal-terzo-piano-e-muore-indagano-i-carabinieri/"
+        }
+      ]
+    }
+  ]
+}
