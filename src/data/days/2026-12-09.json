@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-09",
+  "title": "One woman we remember with love",
+  "intro": "Today we remember one woman from Tuscany. We use only what a published source has shared, and we keep her in our thoughts.",
+  "women": [
+    {
+      "slug": "woman-from-empoli-2026-12-09",
+      "name": "A woman from Empoli",
+      "age": 76,
+      "town": "Empoli",
+      "region": "Tuscany",
+      "tribute": [
+        "A woman from Empoli, aged 76, is in our thoughts."
+      ],
+      "sources": [
+        {
+          "label": "La Nazione (Italian)",
+          "url": "https://www.lanazione.it/empoli/cronaca/donna-investita-incidente-hq8blza0"
+        }
+      ]
+    }
+  ]
+}
