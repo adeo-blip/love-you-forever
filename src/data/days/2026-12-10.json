@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-10",
+  "title": "Five women we remember with love",
+  "intro": "Today we remember five women from Puglia, Piedmont, Liguria, Tuscany and Veneto. We use only what published sources have shared, and we keep each of them in our thoughts.",
+  "women": [
+    {
+      "slug": "antonia-prete-2026-12-10",
+      "name": "Antonia Prete",
+      "age": 79,
+      "town": "Taranto",
+      "region": "Puglia",
+      "tribute": [
+        "Antonia Prete, aged 79, from Taranto, is in our thoughts."
+      ],
+      "sources": [
+        {
+          "label": "Sky TG24 (Italian)",
+          "url": "https://tg24.sky.it/cronaca/2026/12/10/taranto-cadavere-donna-botola-news"
+        }
+      ]
+    },
+    {
+      "slug": "marzia-berzi-2026-12-10",
+      "name": "Marzia Berzi",
+      "age": null,
+      "town": "Novi Ligure",
+      "region": "Piedmont",
+      "tribute": [
+        "Marzia Berzi, aged about 70, from Novi Ligure, is in our thoughts."
+      ],
+      "sources": [
+        {
+          "label": "RadioGold (Italian)",
+          "url": "https://radiogold.it/news-alessandria/454414-tragedia-novi-ligure-donna-muore-nellincendio-appartamento/"
+        }
+      ]
+    },
+    {
+      "slug": "woman-from-chiavari-2026-12-10",
+      "name": "A woman from Chiavari",
+      "age": 80,
+      "town": "Chiavari",
+      "region": "Liguria",
+      "tribute": [
+        "A woman from Chiavari, aged 80, is in our thoughts."
+      ],
+      "sources": [
+        {
+          "label": "Liguria Notizie (Italian)",
+          "url": "https://www.ligurianotizie.it/chiavari-schianto-sulla-rampa-del-supermercato-muore-una-donna-di-80-anni/2026/12/09/1290563/"
+        }
+      ]
+    },
+    {
+      "slug": "woman-from-fosdinovo-2026-12-10",
+      "name": "A woman from Fosdinovo",
+      "age": 73,
+      "town": "Fosdinovo",
+      "region": "Tuscany",
+      "tribute": [
+        "A woman from Fosdinovo, aged 73, is in our thoughts."
+      ],
+      "sources": [
+        {
+          "label": "La Nazione (Italian)",
+          "url": "https://www.lanazione.it/massa-carrara/cronaca/incidente-mortale-fosdinovo-oggi-ozpisy4o"
+        }
+      ]
+    },
+    {
+      "slug": "mara-callegher-2026-12-10",
+      "name": "Mara Callegher",
+      "age": 34,
+      "town": "Refrontolo",
+      "region": "Veneto",
+      "tribute": [
+        "Mara Callegher, aged 34, from Refrontolo, had worked as a primary school teacher. She was a mother to a baby daughter.",
+        "She is remembered in her town and is in our thoughts."
+      ],
+      "sources": [
+        {
+          "label": "Fanpage (Italian)",
+          "url": "https://www.fanpage.it/attualita/mara-muore-a-34-anni-il-giorno-dopo-aver-partorito-la-neonata-sta-bene-indagine-dellulss-2-treviso/"
+        }
+      ]
+    }
+  ]
+}
