@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-11",
+  "title": "Two women and a girl we remember with love",
+  "intro": "Today we remember two women and a girl from Lazio and Lombardy. We use only what published sources have shared, and we keep each of them in our thoughts.",
+  "women": [
+    {
+      "slug": "girl-from-anzio-2026-12-11",
+      "name": "A girl from Anzio",
+      "age": 10,
+      "town": "Anzio",
+      "region": "Lazio",
+      "tribute": [
+        "This 10-year-old girl, who went to school in Anzio, is in our thoughts. Her school said that a small star will shine forever in their hearts, and that the sweetness of her gaze and the time shared together will stay with them."
+      ],
+      "sources": [
+        {
+          "label": "Quotidiano La Voce (Italian)",
+          "url": "https://www.quotidianolavoce.it/2026/12/11/anzio-piange-jamila-il-dolore-della-scuola-per-la-piccola-morta-nellincendio-a-napoli-una-stella-brillera-per-sempre-nei-nostri-cuori/"
+        },
+        {
+          "label": "Il Granchio (Italian)",
+          "url": "https://ilgranchio.it/2026/12/10/andava-a-scuola-ad-anzio-la-bimba-di-10-anni-morta-nel-rogo-di-un-appartamento-a-secondigliano/"
+        }
+      ]
+    },
+    {
+      "slug": "rossella-izzo-2026-12-11",
+      "name": "Rossella Izzo",
+      "age": 73,
+      "town": "Rome",
+      "region": "Lazio",
+      "tribute": [
+        "Rossella Izzo, 73, was an actress, voice artist and director whose work spanned more than fifty years. She gave her Italian voice to many well-known international actresses and directed popular television series.",
+        "Her voice work earned her a Silver Ribbon award, and in 2025 she received an award for her lifetime of achievement. She was also a mother of three."
+      ],
+      "example": "Her life shows the world how long devotion to a craft can bring stories close to many people.",
+      "sources": [
+        {
+          "label": "Notizie.it (Italian)",
+          "url": "https://www.notizie.it/morta-rossella-izzo-storica-voce-italiana-di-meryl-streep/"
+        },
+        {
+          "label": "DiLei (Italian)",
+          "url": "https://dilei.it/vip/morta-rossella-izzo/2978174/amp/"
+        }
+      ]
+    },
+    {
+      "slug": "mother-from-ponte-nossa-2026-12-11",
+      "name": "A mother from Ponte Nossa",
+      "age": 83,
+      "town": "Ponte Nossa",
+      "region": "Lombardy",
+      "tribute": [
+        "She was originally from Parre and lived in Ponte Nossa, where she shared her home with a cat. A neighbour remembered her as a sunny and cheerful person.",
+        "She was a mother, and we keep her and her daughter in our thoughts."
+      ],
+      "sources": [
+        {
+          "label": "Bergamo Tomorrow (Italian)",
+          "url": "https://www.bergamotomorrow.it/2026/12/10/ponte-nossa-muore-intossicata-in-casa-il-vicino-tenta-di-salvarla/"
+        },
+        {
+          "label": "Bergamonews (Italian)",
+          "url": "https://www.bergamonews.it/2026/12/09/tragedia-in-casa-a-pontenossa-dimentica-il-fornello-acceso-e-muore-intossicata-dal-fumo/943550"
+        }
+      ]
+    }
+  ]
+}
