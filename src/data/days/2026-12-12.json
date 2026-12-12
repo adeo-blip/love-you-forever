@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-12",
+  "title": "Two women we remember with love",
+  "intro": "Today we remember two women from Umbria and Puglia. We use only what published sources have shared, and we keep each of them in our thoughts.",
+  "women": [
+    {
+      "slug": "aurora-allen-2026-12-12",
+      "name": "Aurora Allen",
+      "age": 20,
+      "town": "Castel del Piano, Perugia",
+      "region": "Umbria",
+      "tribute": [
+        "Aurora Allen, 20, lived in Castel del Piano, near Perugia. She completed her studies at the Liceo Alessi and went on to the University of Perugia.",
+        "One of her teachers remembered the grace with which she lived, the care she gave to her relationships, her talent for writing about herself and her strength in difficult moments."
+      ],
+      "example": "Her life shows the world that care for the people around us is remembered with real warmth.",
+      "sources": [
+        {
+          "label": "Quotidiano Nazionale (Italian)",
+          "url": "https://www.quotidiano.net/cronaca/aurora-investita-e-uccisa-sulla-pievaiola-wjpkdw9o"
+        },
+        {
+          "label": "Umbria Domani (Italian)",
+          "url": "https://www.umbriadomani.it/in-evidenza/castel-del-piano-in-lutto-piange-aura-allen-la-ragazzo-di-20-anni-dal-viso-pulito-travolta-e-uccisa-da-unauto-sulla-pievaiola-352221/"
+        }
+      ]
+    },
+    {
+      "slug": "angela-consalvo-2026-12-12",
+      "name": "Angela Consalvo",
+      "age": 46,
+      "town": "Bari",
+      "region": "Puglia",
+      "tribute": [
+        "Angela Consalvo, 46, from Bari, was a passionate and constant supporter of her city's football team, and well known among its organised fans.",
+        "Friends remembered her as warm and sunny, someone who knew how to give good advice. Her football club also remembered her as a great fan."
+      ],
+      "example": "Her life shows the world how a shared passion can bring people together and make a person dear to many.",
+      "sources": [
+        {
+          "label": "TeleBari (Italian)",
+          "url": "https://www.telebari.it/attualita/274278-addio-ad-angela-consalvo-cuore-biancorosso-spezzato-a-46-anni-ora-tifa-bari-dalla-curva-del-paradiso.html"
+        },
+        {
+          "label": "Antenna Sud (Italian)",
+          "url": "https://www.antennasud.com/bari-lutto-nel-mondo-del-tifo-addio-ad-angela-consalvo/"
+        }
+      ]
+    }
+  ]
+}
