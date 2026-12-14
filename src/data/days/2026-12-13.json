@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-13",
+  "title": "Five women we remember with love",
+  "intro": "Today we remember five women from Lazio, Campania, Veneto and Puglia. We use only what published sources have shared, and we keep each of them in our thoughts.",
+  "women": [
+    {
+      "slug": "sofia-faticoni-2026-12-13",
+      "name": "Sofia Faticoni",
+      "age": 38,
+      "town": "Monte San Giovanni Campano",
+      "region": "Lazio",
+      "tribute": [
+        "Sofia Faticoni, 38, lived in Monte San Giovanni Campano, in the province of Frosinone. She ran a flower shop, had also worked in a supermarket, and was widely respected in her town.",
+        "She was a mother of three children, and has been described as a loving and caring mum, deeply attached to her family."
+      ],
+      "example": "Her life shows the world how much a mother's loving care can mean to her family and to a whole town.",
+      "sources": [
+        {
+          "label": "Frosinone News (Italian)",
+          "url": "https://www.frosinonenews.eu/stroncata-da-un-malore-muore-la-giovane-mamma-sofia-faticoni-la-tragedia-in-centro/"
+        },
+        {
+          "label": "Penna e Spada (Italian)",
+          "url": "https://www.pennaespada.it/stroncata-da-un-malore-a-santa-giusta---aveva-38-anni"
+        }
+      ]
+    },
+    {
+      "slug": "woman-from-the-naples-area-2026-12-13",
+      "name": "A woman from the Naples area",
+      "age": 76,
+      "town": "Naples area",
+      "region": "Campania",
+      "tribute": [
+        "A woman from the Naples area, 76, is in our thoughts."
+      ],
+      "sources": [
+        {
+          "label": "Edizione Caserta (Italian)",
+          "url": "https://edizionecaserta.net/2026/12/12/tragedia-a-pranzo-muore-soffocata-durante-il-pasto/"
+        }
+      ]
+    },
+    {
+      "slug": "caterina-fodera-2026-12-13",
+      "name": "Caterina Foderà",
+      "age": 84,
+      "town": "Rome",
+      "region": "Lazio",
+      "tribute": [
+        "Caterina Foderà, 84, from Rome, is in our thoughts."
+      ],
+      "sources": [
+        {
+          "label": "Fanpage (Italian)",
+          "url": "https://www.fanpage.it/roma/si-chiamava-caterina-fodera-la-donna-travolta-e-uccisa-da-unauto-oggi-in-via-mattia-battistini-a-roma/"
+        }
+      ]
+    },
+    {
+      "slug": "bruna-cestari-2026-12-13",
+      "name": "Bruna Cestari",
+      "age": 63,
+      "town": "Lendinara",
+      "region": "Veneto",
+      "tribute": [
+        "Bruna Cestari, 63, from Lendinara, in the province of Rovigo, is in our thoughts."
+      ],
+      "sources": [
+        {
+          "label": "La Voce di Rovigo, via Beloud (Italian)",
+          "url": "https://www.beloud.com/news/152133634"
+        }
+      ]
+    },
+    {
+      "slug": "pasqualuccia-piacquadio-2026-12-13",
+      "name": "Pasqualuccia Piacquadio",
+      "age": 82,
+      "town": "Pietramontecorvino",
+      "region": "Puglia",
+      "tribute": [
+        "Pasqualuccia Piacquadio, 82, originally from Pietramontecorvino, in the province of Foggia, is in our thoughts."
+      ],
+      "sources": [
+        {
+          "label": "L'Edicola (Italian)",
+          "url": "https://ledicola.it/foggia/foggia-martedi-i-funerali-delle-due-vittime-degli-ultimi-incidenti-stradali"
+        }
+      ]
+    }
+  ]
+}
