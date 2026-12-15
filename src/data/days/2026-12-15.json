@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-15",
+  "title": "Four women we remember with love",
+  "intro": "Today we remember four women from Lombardy, Abruzzo and Campania. We use only what published sources have shared, and we keep each of them in our thoughts.",
+  "women": [
+    {
+      "slug": "barbara-collina-2026-12-15",
+      "name": "Barbara Collina",
+      "age": 33,
+      "town": "Ternate",
+      "region": "Lombardy",
+      "tribute": [
+        "Barbara Collina, 33, from Ternate, is in our thoughts."
+      ],
+      "sources": [
+        { "label": "Cavaliere News (Italian)", "url": "https://cavalierenews.it/giallo-nei-boschi-di-casale-litta-barbara-collina-muore-a-33-anni-travolta-da-un-autocarro-il-racconto-dellautista-e-lautopsia-disposta-dalla-procura/" }
+      ]
+    },
+    {
+      "slug": "michelina-cardilli-2026-12-15",
+      "name": "Michelina Cardilli",
+      "age": 73,
+      "town": "Massa d'Albe",
+      "region": "Abruzzo",
+      "tribute": [
+        "Michelina Cardilli, 73, from Massa d'Albe, is in our thoughts."
+      ],
+      "sources": [
+        { "label": "Abruzzo Cityrumors (Italian)", "url": "https://abruzzo.cityrumors.it/laquila/avezzano-donna-di-73-anni-muore-dopo-la-caduta-da-un-balcone-a-cupello.html" }
+      ]
+    },
+    {
+      "slug": "woman-from-the-nola-area-2026-12-15",
+      "name": "A woman from the Nola area",
+      "age": 65,
+      "town": "Nola area",
+      "region": "Campania",
+      "tribute": [
+        "A woman from the Nola area, 65, is in our thoughts."
+      ],
+      "sources": [
+        { "label": "Metropolis (Italian)", "url": "https://www.metropolisweb.it/2026/12/14/tragico-incidente-nel-nolano-muore-una-65enne-di-saviano/" }
+      ]
+    },
+    {
+      "slug": "woman-from-rozzano-2026-12-15",
+      "name": "A woman from Rozzano",
+      "age": null,
+      "town": "Rozzano",
+      "region": "Lombardy",
+      "tribute": [
+        "A woman from Rozzano is in our thoughts."
+      ],
+      "sources": [
+        { "label": "MI-Lorenteggio (Italian)", "url": "https://www.mi-lorenteggio.com/2026/12/14/rozzano-incendio-in-un-appartamento-morta-anziana/" }
+      ]
+    }
+  ]
+}
