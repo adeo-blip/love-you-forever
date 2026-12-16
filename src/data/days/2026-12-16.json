@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-16",
+  "title": "Two women we remember with love",
+  "intro": "Today we remember two women from Sicily and Campania. We use only what published sources have shared, and we keep each of them in our thoughts.",
+  "women": [
+    {
+      "slug": "floriana-gurrieri-2026-12-16",
+      "name": "Floriana Gurrieri",
+      "age": 28,
+      "town": "Scicli",
+      "region": "Sicily",
+      "tribute": [
+        "Floriana Gurrieri, 28, was a familiar face in Scicli and nearby towns. Each morning she delivered bread to local shops, and she was the mother of a young daughter.",
+        "She is in our thoughts."
+      ],
+      "sources": [
+        {
+          "label": "RagusaOggi (Italian)",
+          "url": "https://www.ragusaoggi.it/scicli-chi-era-floriana-gurrieri-il-pane-allalba-la-figlia-e-la-relazione-chiusa/"
+        }
+      ]
+    },
+    {
+      "slug": "veronica-borzacchiello-2026-12-16",
+      "name": "Veronica Borzacchiello",
+      "age": 44,
+      "town": "Carinaro",
+      "region": "Campania",
+      "tribute": [
+        "Veronica Borzacchiello, 44, lived in Carinaro. She was a wife and a mother, and her mayor described her as a model citizen.",
+        "She is in our thoughts."
+      ],
+      "sources": [
+        {
+          "label": "Pupia (Italian)",
+          "url": "https://pupia.tv/2026/12/aree/campania/caserta-provincia/carinaro/aversa-scontro-tra-due-auto-in-via-nobel-muore-una-44enne-di-carinaro/664381"
+        }
+      ]
+    }
+  ]
+}
