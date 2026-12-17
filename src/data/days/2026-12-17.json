@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-17",
+  "title": "Five women we remember with love",
+  "intro": "Today we remember five women from Puglia, Lazio, Campania and Piedmont. We use only what published sources have shared, and we keep each of them in our thoughts.",
+  "women": [
+    {
+      "slug": "giusy-guarnieri-2026-12-17",
+      "name": "Giusy Guarnieri",
+      "age": 26,
+      "town": "Conversano",
+      "region": "Puglia",
+      "tribute": [
+        "Giusy Guarnieri, 26, was from Conversano.",
+        "She is in our thoughts."
+      ],
+      "sources": [
+        {
+          "label": "Notizie.it (Italian)",
+          "url": "https://www.notizie.it/moto-contro-auto-morti-giovani-chi-erano-vittime/"
+        }
+      ]
+    },
+    {
+      "slug": "a-woman-from-ostia-2026-12-17",
+      "name": "A woman from Ostia",
+      "age": null,
+      "town": "Ostia",
+      "region": "Lazio",
+      "tribute": [
+        "A woman from Ostia is in our thoughts."
+      ],
+      "sources": [
+        {
+          "label": "OstiaTV (Italian)",
+          "url": "https://www.ostiatv.it/ostia-incendio-in-un-appartamento-di-viale-vasco-de-gama-trovata-una-donna-senza-vita.html"
+        }
+      ]
+    },
+    {
+      "slug": "antonia-paparella-2026-12-17",
+      "name": "Antonia Paparella",
+      "age": 86,
+      "town": "Ruvo di Puglia",
+      "region": "Puglia",
+      "tribute": [
+        "Antonia Paparella, 86, lived in Ruvo di Puglia.",
+        "She is in our thoughts."
+      ],
+      "sources": [
+        {
+          "label": "RuvoViva (Italian)",
+          "url": "https://www.ruvoviva.it/notizie/trovata-morta-in-casa-e-mistero-l-appartamento-era-a-soqquadro"
+        }
+      ]
+    },
+    {
+      "slug": "italia-calandro-2026-12-17",
+      "name": "Italia Calandro",
+      "age": 23,
+      "town": "Arpaise",
+      "region": "Campania",
+      "tribute": [
+        "Italia Calandro, 23, from Arpaise, was the mother of two young sons.",
+        "Her community paused to honour her, and she is in our thoughts."
+      ],
+      "sources": [
+        {
+          "label": "Edizione Caserta (Italian)",
+          "url": "https://edizionecaserta.net/2026/12/17/madre-23enne-muore-in-un-tragico-incidente-fissato-laddio-a-italia/"
+        }
+      ]
+    },
+    {
+      "slug": "negica-stojkova-2026-12-17",
+      "name": "Negica Stojkova",
+      "age": 56,
+      "town": "Dogliani",
+      "region": "Piedmont",
+      "tribute": [
+        "Negica Stojkova, 56, was born in North Macedonia and made her home in Dogliani for almost thirty years.",
+        "She worked for a local printing company and was a mother of two.",
+        "She is in our thoughts."
+      ],
+      "sources": [
+        {
+          "label": "Gazzetta d'Alba (Italian)",
+          "url": "https://www.gazzettadalba.it/2026/12/uccisa-dal-marito-nella-loro-abitazione-a-dogliani-prima-dello-schianto-con-un-camion-la-vittima-e-negica-stojkova/"
+        }
+      ]
+    }
+  ]
+}
