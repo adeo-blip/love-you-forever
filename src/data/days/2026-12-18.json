@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-18",
+  "title": "One woman we remember with love",
+  "intro": "Today we remember one woman from Lombardy. We use only what published sources have shared, and we keep her in our thoughts.",
+  "women": [
+    {
+      "slug": "aurora-bonardi-marone",
+      "name": "Aurora Bonardi",
+      "age": 76,
+      "town": "Marone",
+      "region": "Lombardy",
+      "tribute": [
+        "Aurora Bonardi, 76, lived in Marone, on the shore of Lake Iseo in Lombardy.",
+        "She is in our thoughts."
+      ],
+      "sources": [
+        {
+          "label": "Brescia Tomorrow (Italian)",
+          "url": "https://www.bresciatomorrow.it/2026/12/17/marone-aurora-bonardi-muore-dopo-essere-stata-schiacciata-da-unauto-era-la-zia-del-sindaco/"
+        },
+        {
+          "label": "ANSA (Italian)",
+          "url": "https://www.ansa.it/lombardia/notizie/2026/12/17/anziana-travolta-da-unauto-in-retromarcia-muore-in-ospedale_45cd3092-1b0d-4b01-a74b-a39746e29c96.html"
+        }
+      ]
+    }
+  ]
+}
