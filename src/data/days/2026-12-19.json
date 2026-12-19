@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-19",
+  "title": "Two women we remember with love",
+  "intro": "Today we remember two women, one from Lazio and one from Lombardy. We use only what published sources have shared, and we keep them in our thoughts.",
+  "women": [
+    {
+      "slug": "valentina-zof-latina",
+      "name": "Valentina Zof",
+      "age": 52,
+      "town": "Latina",
+      "region": "Lazio",
+      "tribute": [
+        "Valentina Zof, 52, lived in the countryside near Latina, in Lazio.",
+        "She is in our thoughts."
+      ],
+      "sources": [
+        {
+          "label": "Alphabet City (Italian)",
+          "url": "https://alphabetcity.it/2026/12/18/latina-52enne-dal-pitbull-del-figlio-a-borgo-faiti-morta-dissanguata-al-goretti-il-cane-aveva-gia-morso-il-marito/"
+        },
+        {
+          "label": "The Social Post (Italian)",
+          "url": "https://www.thesocialpost.it/2026/12/18/una-pozza-di-sangue-valentina-trovata-morta-in-casa-dalla-figlia-spaventoso/"
+        }
+      ]
+    },
+    {
+      "slug": "woman-somma-lombardo",
+      "name": "A woman from Somma Lombardo",
+      "age": 54,
+      "town": "Somma Lombardo",
+      "region": "Lombardy",
+      "tribute": [
+        "She was 54 and lived in Coarezza, part of Somma Lombardo, in Lombardy.",
+        "She is in our thoughts."
+      ],
+      "sources": [
+        {
+          "label": "ANSA (Italian)",
+          "url": "https://www.ansa.it/lombardia/notizie/2026/12/19/incendio-in-un-appartamento-nel-varesotto-muore-donna-di-54-anni_1ab1b353-65b0-44cc-a2b8-6552517cd5aa.html"
+        },
+        {
+          "label": "VareseNoi (Italian)",
+          "url": "https://www.varesenoi.it/2026/12/19/leggi-notizia/argomenti/cronaca-20/articolo/tragedia-a-somma-lombardo-donna-di-54-anni-muore-nellincendio-della-sua-abitazione.html"
+        }
+      ]
+    }
+  ]
+}
