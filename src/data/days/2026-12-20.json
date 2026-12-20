@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-20",
+  "title": "Three women we remember with love",
+  "intro": "Today we remember three women, from Piedmont and Campania. Their tributes use only what trusted sources have shared about them, and we keep their names in the light with gratitude.",
+  "women": [
+    {
+      "slug": "stefania-portigliatti-barbos-giaveno",
+      "name": "Stefania Portigliatti Barbos",
+      "age": 52,
+      "town": "Giaveno",
+      "region": "Piedmont",
+      "tribute": [
+        "Stefania Portigliatti Barbos, 52, from Giaveno, is in our thoughts."
+      ],
+      "sources": [
+        { "label": "Eco del Chisone (Italian)", "url": "https://www.ecodelchisone.it/news/2026-12-19/trana-schianto-frontale-due-auto-muore-una-donna-52-anni-63490" }
+      ]
+    },
+    {
+      "slug": "nadia-assimendine-benevento",
+      "name": "Nadia Assimendine",
+      "age": 41,
+      "town": "Benevento",
+      "region": "Campania",
+      "tribute": [
+        "Nadia Assimendine, 41, lived in Benevento. She was a mother of three children, and she is in our thoughts."
+      ],
+      "sources": [
+        { "label": "ANSA (Italian)", "url": "https://ansa.it/sito/notizie/cronaca/2026/12/19/donna-morta-a-benevento-gli-investigatori-stanno-ascoltando-il-marito_25d00123-651b-426c-9b3b-29a3970ff1a6.html" }
+      ]
+    },
+    {
+      "slug": "a-woman-from-laviano",
+      "name": "A woman from Laviano",
+      "age": null,
+      "town": "Laviano",
+      "region": "Campania",
+      "tribute": [
+        "A woman from Laviano is in our thoughts today."
+      ],
+      "sources": [
+        { "label": "Salerno Notizie (Italian)", "url": "https://www.salernonotizie.it/2026/12/19/incidente-mortale-a-bagni-di-contursi-muore-una-donna-di-laviano/" }
+      ]
+    }
+  ]
+}
