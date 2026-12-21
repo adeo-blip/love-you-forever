@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-21",
+  "title": "Four women we remember with love",
+  "intro": "Today we remember four women, from Lazio and Lombardy. Their tributes use only what trusted sources have shared about them, and we keep their names in the light with gratitude.",
+  "women": [
+    {
+      "slug": "carola-sagliocco-latina",
+      "name": "Carola Sagliocco",
+      "age": 25,
+      "town": "Latina",
+      "region": "Lazio",
+      "tribute": [
+        "Carola Sagliocco, 25, lived in the centre of Latina with her family, where she was well known and liked. She had a degree in Economics.",
+        "She is in our thoughts."
+      ],
+      "sources": [
+        { "label": "Etruria News (Italian)", "url": "https://etrurianews.it/2026/12/20/latina-incidente-mortale-nella-notte-la-vittima-e-carola-sagliocco-aveva-25-anni/" }
+      ]
+    },
+    {
+      "slug": "francesca-bressanelli-berzo-inferiore",
+      "name": "Francesca Bressanelli",
+      "age": 28,
+      "town": "Berzo Inferiore",
+      "region": "Lombardy",
+      "tribute": [
+        "Francesca Bressanelli, 28, grew up in Sellero and lived in Berzo Inferiore. She was a physiotherapist, with two university degrees, and she was well known in Valcamonica.",
+        "Friends describe her as kind and friendly. She loved her work and dreamed of travelling."
+      ],
+      "example": "Her love for her work shows how a caring profession can be a true calling.",
+      "sources": [
+        { "label": "Fanpage (Italian)", "url": "https://www.fanpage.it/milano/francesca-bressanelli-morta-nel-frontale-su-una-fiat-500-depoca-indagato-il-compagno-per-omicidio-stradale/" }
+      ]
+    },
+    {
+      "slug": "alessandra-torelli-rome",
+      "name": "Alessandra Torelli",
+      "age": null,
+      "town": "Rome",
+      "region": "Lazio",
+      "tribute": [
+        "Alessandra Torelli, from Rome, is in our thoughts."
+      ],
+      "sources": [
+        { "label": "Canale Dieci (Italian)", "url": "https://canaledieci.it/2026/12/21/incendio-nellattico-ai-parioli-e-morta-in-ospedale-la-proprietaria-50enne-troppo-gravi-le-ustioni-riportate/" }
+      ]
+    },
+    {
+      "slug": "chiara-mattiello-rocca-di-papa",
+      "name": "Chiara Mattiello",
+      "age": 33,
+      "town": "Rocca di Papa",
+      "region": "Lazio",
+      "tribute": [
+        "Chiara Mattiello, 33, from Rocca di Papa, worked at a local supermarket. She is in our thoughts."
+      ],
+      "sources": [
+        { "label": "Fanpage (Italian)", "url": "https://fanpage.it/roma/chiara-mattiello-scende-dallautobus-e-muore-investita-da-unauto-mentre-attraversa-la-strada" }
+      ]
+    }
+  ]
+}
