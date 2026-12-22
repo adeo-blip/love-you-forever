@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-22",
+  "title": "One woman we remember with love",
+  "intro": "Today we remember one woman from Tuscany. We keep her in our thoughts with respect and gratitude.",
+  "women": [
+    {
+      "slug": "a-woman-from-prato",
+      "name": "A woman from Prato",
+      "age": 83,
+      "town": "Prato",
+      "region": "Tuscany",
+      "tribute": [
+        "A woman from Prato, aged 83, is in our thoughts today."
+      ],
+      "sources": [
+        { "label": "Italpress (Italian)", "url": "https://www.italpress.com/donna-trovata-morta-in-casa-a-prato-il-fratello-ricoverato-in-gravi-condizioni/" },
+        { "label": "Fanpage (Italian)", "url": "https://www.fanpage.it/attualita/telefonata-al-118-fa-scattare-i-soccorsi-sanitari-trovano-la-porta-chiusa-donna-morta-e-fratello-in-gravi-condizioni/" }
+      ]
+    }
+  ]
+}
