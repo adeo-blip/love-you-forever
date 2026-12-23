@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-23",
+  "title": "Three women we remember with love",
+  "intro": "Today we remember three women from Abruzzo and Piedmont. We keep them in our thoughts with respect and gratitude.",
+  "women": [
+    {
+      "slug": "a-woman-from-chieti",
+      "name": "A woman from Chieti",
+      "age": 51,
+      "town": "Chieti",
+      "region": "Abruzzo",
+      "tribute": [
+        "A woman from Chieti, aged 51, is in our thoughts today."
+      ],
+      "sources": [
+        { "label": "LiveSicilia (Italian)", "url": "https://livesicilia.it/incidente-chieti-auto-contro-autobus-morta-donna-51-anni/" },
+        { "label": "ChietiToday (Italian)", "url": "https://www.chietitoday.it/cronaca/incidente-stradale/incidente-mortale-via-per-popoli-chieti-auto-autobus-tua-22-dicembre-2026.html" }
+      ]
+    },
+    {
+      "slug": "a-woman-from-castelletto-sopra-ticino",
+      "name": "A woman from Castelletto sopra Ticino",
+      "age": 87,
+      "town": "Castelletto sopra Ticino",
+      "region": "Piedmont",
+      "tribute": [
+        "A woman from Castelletto sopra Ticino, aged 87, is in our thoughts today."
+      ],
+      "sources": [
+        { "label": "Corriere di Novara (Italian)", "url": "https://corrieredinovara.it/castelletto-sopra-ticino/castelletto-ticino-investita-da-unauto-muore-una-donna-di-87-anni" },
+        { "label": "NovaraToday (Italian)", "url": "https://www.novaratoday.it/cronaca/incidente-stradale/donna-87-anni-investita-morta-castelletto-sopra-ticino.html" }
+      ]
+    },
+    {
+      "slug": "a-woman-from-montesilvano",
+      "name": "A woman from Montesilvano",
+      "age": 53,
+      "town": "Montesilvano",
+      "region": "Abruzzo",
+      "tribute": [
+        "A woman from Montesilvano, aged 53, is in our thoughts today. Her son keeps her in his heart."
+      ],
+      "sources": [
+        { "label": "Il Centro (Italian)", "url": "https://www.ilcentro.it/pescara/accende-il-braciere-in-casa-53enne-muore-intossicata-dal-monossido-tragedia-a-montesilvano-hx5xsn06" },
+        { "label": "Il Pescara (Italian)", "url": "https://www.ilpescara.it/cronaca/montesilvano/tragedia-montesilvano-accende-braciere-donna-muore-intossicata-monossido.html" }
+      ]
+    }
+  ]
+}
