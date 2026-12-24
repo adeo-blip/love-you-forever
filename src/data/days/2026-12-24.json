@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-24",
+  "title": "Five women we remember with love",
+  "intro": "Today we remember five women from Abruzzo, Lazio and Lombardy. We keep them in our thoughts with respect and gratitude.",
+  "women": [
+    {
+      "slug": "fatiha-citta-sant-angelo",
+      "name": "Fatiha",
+      "age": 22,
+      "town": "Città Sant'Angelo",
+      "region": "Abruzzo",
+      "tribute": [
+        "Fatiha, 22, had moved to Città Sant'Angelo to begin a new chapter of her life.",
+        "Those who supported her remembered her as hard-working and kind, and as someone who wanted to build her own independence. She is in our thoughts today."
+      ],
+      "example": "Her wish to stand on her own feet through honest work shows the quiet courage of a young woman building her future.",
+      "sources": [
+        { "label": "ANSA (Italian)", "url": "https://ansa.it/sito/notizie/cronaca/2026/12/23/femminicidio-nel-pescarese-ragazza-muore-accoltellata-in-strada_5461ce06-7856-46e8-afa9-259e27fc67eb.html" },
+        { "label": "Marsica Live (Italian)", "url": "https://marsicalive.it/fatiha-uccisa-dal-padre-parla-il-sindaco-nessuna-figlia-dovrebbe-mai-perdere-la-vita-per-mano-di-chi-glielha-donata/" }
+      ]
+    },
+    {
+      "slug": "a-woman-from-marino",
+      "name": "A woman from Marino",
+      "age": 71,
+      "town": "Marino",
+      "region": "Lazio",
+      "tribute": [
+        "A woman from Marino, aged 71, is in our thoughts today."
+      ],
+      "sources": [
+        { "label": "Roma Tomorrow (Italian)", "url": "https://www.romatomorrow.it/2026/12/23/travolta-e-uccisa-sullappia-muore-una-donna-di-71-anni/" },
+        { "label": "Canale Dieci (Italian)", "url": "https://canaledieci.it/2026/12/23/tragico-incidente-a-marino-donna-muore-investita-sulla-via-appia/" }
+      ]
+    },
+    {
+      "slug": "pierina-marelli-cabiate",
+      "name": "Pierina Marelli",
+      "age": 89,
+      "town": "Cabiate",
+      "region": "Lombardy",
+      "tribute": [
+        "Pierina Marelli, 89, is in our thoughts today."
+      ],
+      "sources": [
+        { "label": "Fanpage (Italian)", "url": "https://www.fanpage.it/milano/salgono-a-tre-le-vittime-dellincendio-nella-casa-di-riposo-a-cabiate-morta-in-ospedale-anche-antonietta-fratus/" },
+        { "label": "ANSA (Italian)", "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/incendio-in-una-casa-di-riposo-nel-comasco-tre-morti-_a9b4fe67-0df5-4848-811d-acf3de40ec4d.html" }
+      ]
+    },
+    {
+      "slug": "antonietta-corrias-cabiate",
+      "name": "Antonietta Corrias",
+      "age": 85,
+      "town": "Cabiate",
+      "region": "Lombardy",
+      "tribute": [
+        "Antonietta Corrias, 85, is in our thoughts today."
+      ],
+      "sources": [
+        { "label": "Fanpage (Italian)", "url": "https://www.fanpage.it/milano/salgono-a-tre-le-vittime-dellincendio-nella-casa-di-riposo-a-cabiate-morta-in-ospedale-anche-antonietta-fratus/" },
+        { "label": "ANSA (Italian)", "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/incendio-in-una-casa-di-riposo-nel-comasco-tre-morti-_a9b4fe67-0df5-4848-811d-acf3de40ec4d.html" }
+      ]
+    },
+    {
+      "slug": "antonietta-giuseppina-fratus-cabiate",
+      "name": "Antonietta Giuseppina Fratus",
+      "age": 89,
+      "town": "Cesano Maderno",
+      "region": "Lombardy",
+      "tribute": [
+        "Antonietta Giuseppina Fratus, 89, originally from Cesano Maderno, is in our thoughts today."
+      ],
+      "sources": [
+        { "label": "Fanpage (Italian)", "url": "https://www.fanpage.it/milano/salgono-a-tre-le-vittime-dellincendio-nella-casa-di-riposo-a-cabiate-morta-in-ospedale-anche-antonietta-fratus/" },
+        { "label": "ANSA (Italian)", "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/incendio-in-una-casa-di-riposo-nel-comasco-tre-morti-_a9b4fe67-0df5-4848-811d-acf3de40ec4d.html" }
+      ]
+    }
+  ]
+}
