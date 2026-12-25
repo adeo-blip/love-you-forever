@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-25",
+  "title": "One woman we remember with love",
+  "intro": "Today we remember a young woman from Lombardy. We keep her in our thoughts with respect and gratitude.",
+  "women": [
+    {
+      "slug": "a-woman-from-paderno-dugnano",
+      "name": "A woman from Paderno Dugnano",
+      "age": 25,
+      "town": "Paderno Dugnano",
+      "region": "Lombardy",
+      "tribute": [
+        "A woman from Paderno Dugnano, aged 25, is in our thoughts today."
+      ],
+      "sources": [
+        { "label": "Fanpage (Italian)", "url": "https://www.fanpage.it/milano/ragazza-di-25-anni-travolta-da-un-treno-nel-milanese-e-morta-sul-colpo/" }
+      ]
+    }
+  ]
+}
