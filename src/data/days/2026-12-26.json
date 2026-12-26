@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-26",
+  "title": "One woman we remember with love",
+  "intro": "Today we remember one woman from Sardinia. We keep her in our thoughts with respect and gratitude.",
+  "women": [
+    {
+      "slug": "silvia-congia-buggerru",
+      "name": "Silvia Congia",
+      "age": 37,
+      "town": "Buggerru",
+      "region": "Sardinia",
+      "tribute": [
+        "Silvia Congia, 37, came from Buggerru in south-west Sardinia. She was the mother of a seven-year-old daughter and worked caring for elderly people in nearby Fluminimaggiore.",
+        "Those who knew her described her as cheerful, devoted to her work and close to her little girl. She is in our thoughts today."
+      ],
+      "sources": [
+        { "label": "Il Fatto Quotidiano (Italian)", "url": "https://www.ilfattoquotidiano.it/2026/12/25/silvia-congia-buggerru-morte-indagini-notizie/8612951/" },
+        { "label": "Fanpage (Italian)", "url": "https://www.fanpage.it/attualita/arriva-in-ospedale-con-lesioni-gravissime-e-muore-chi-era-e-cose-successo-a-silvia-congia-ascoltato-un-uomo/" }
+      ]
+    }
+  ]
+}
