@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-27",
+  "title": "One woman we remember with love",
+  "intro": "Today we remember one young woman from Lombardy. We keep her in our thoughts with respect and gratitude.",
+  "women": [
+    {
+      "slug": "camilla-leoni-varese",
+      "name": "Camilla Leoni",
+      "age": 24,
+      "town": "Varese",
+      "region": "Lombardy",
+      "tribute": [
+        "Camilla Leoni, 24, lived in Varese. She studied at the Frattini art high school, then followed sports science at the University of Insubria.",
+        "She continued her studies in Padua and graduated there in preventive and adapted motor sciences. She is in our thoughts today."
+      ],
+      "sources": [
+        { "label": "Quotidiano Nazionale (Italian)", "url": "https://www.quotidiano.net/cronaca/cittiglio-precipita-dal-parapendio-morta-ragazza-24-anni-ac17oddi" },
+        { "label": "La Provincia di Varese (Italian)", "url": "https://www.laprovinciadivarese.it/cittiglio-tragedia-in-parapendio-muore-camilla-leoni-416072/" }
+      ]
+    }
+  ]
+}
