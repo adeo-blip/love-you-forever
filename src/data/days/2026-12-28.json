@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-28",
+  "title": "Five women we remember with love",
+  "intro": "Today we remember five women from across Italy. We keep each of them in our thoughts with respect and gratitude.",
+  "women": [
+    {
+      "slug": "graziella-carena-torino",
+      "name": "Graziella Carena",
+      "age": 58,
+      "town": "Turin",
+      "region": "Piedmont",
+      "tribute": [
+        "Graziella Carena, 58, lived in Turin. She is in our thoughts today."
+      ],
+      "sources": [
+        { "label": "Fanpage (Italian)", "url": "https://www.fanpage.it/attualita/graziella-carena-uccisa-a-torino-fermato-il-marito-davide-pompa-perche-laccusa-e-di-omicidio-e-non-di-femminicidio/" },
+        { "label": "ANSA (Italian)", "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/donna-trovata-morta-in-casa-a-torino-indagine-per-sospetto-femminicidio_d25a4b1c-1da4-4f63-8961-b4d211d7aab3.html" }
+      ]
+    },
+    {
+      "slug": "deepthika-nishani-perera-bodhiya-baduge-milano",
+      "name": "Deepthika Nishani Perera Bodhiya Baduge",
+      "age": 42,
+      "town": "Milan",
+      "region": "Lombardy",
+      "tribute": [
+        "Deepthika Nishani Perera Bodhiya Baduge, 42, came from Sri Lanka and was visiting Milan. She is in our thoughts today."
+      ],
+      "sources": [
+        { "label": "Il Fatto Quotidiano (Italian)", "url": "https://www.ilfattoquotidiano.it/2026/12/28/donna-srilankese-morta-bb-milano/8614022/" },
+        { "label": "Il Giornale d'Italia (Italian)", "url": "https://www.ilgiornaleditalia.it/news/cronaca/847240/turista-trovata-morta-sul-letto-apart-hotel-lupetta-5-milano-fermato-omicidio-uomo-31-anni-sri-lanka.html" }
+      ]
+    },
+    {
+      "slug": "milena-ciceri-eupilio",
+      "name": "Milena Ciceri",
+      "age": 83,
+      "town": "Eupilio",
+      "region": "Lombardy",
+      "tribute": [
+        "Milena Ciceri, 83, lived in Eupilio, in the province of Como, and was originally from Milan. She is in our thoughts today."
+      ],
+      "sources": [
+        { "label": "Il Giorno (Italian)", "url": "https://www.ilgiorno.it/como/cronaca/incidente-longone-segrino-morta-donna-467e548a" },
+        { "label": "Fanpage (Italian)", "url": "https://www.fanpage.it/milano/incidente-mortale-a-longone-al-segrino-scontro-fra-due-auto-morta-un83enne-ferite-altre-tre-donne/" }
+      ]
+    },
+    {
+      "slug": "a-woman-from-solbiate",
+      "name": "A woman from Solbiate",
+      "age": 90,
+      "town": "Solbiate",
+      "region": "Lombardy",
+      "tribute": [
+        "A woman from Solbiate, in the province of Como, aged 90, is in our thoughts today."
+      ],
+      "sources": [
+        { "label": "Fanpage (Italian)", "url": "https://www.fanpage.it/milano/usa-lalcol-per-ravvivare-la-stufa-e-viene-investita-dal-ritorno-di-fiamma-anziana-trovata-morta-in-casa-a-solbiate/" }
+      ]
+    },
+    {
+      "slug": "a-woman-visiting-sedico",
+      "name": "A woman visiting Sedico",
+      "age": 37,
+      "town": "Sedico",
+      "region": "Veneto",
+      "tribute": [
+        "A woman aged 37, visiting Sedico in the province of Belluno, is in our thoughts today."
+      ],
+      "sources": [
+        { "label": "il Dolomiti (Italian)", "url": "https://www.ildolomiti.it/cronaca/2026/sedico-escursionista-morta-val-fogare-soccorso-alpino" },
+        { "label": "TVI Web (Italian)", "url": "https://www.tviweb.it/precipita-per-20-metri-lungo-il-sentiero-trovata-morta-unescursionista-di-37-anni/" }
+      ]
+    }
+  ]
+}
