@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-29",
+  "title": "Three women we remember with love",
+  "intro": "Today we remember three women from Umbria and Sardinia. Their tributes use only what trusted sources have shared, and we keep their names in the light with gratitude.",
+  "women": [
+    {
+      "slug": "egle-danesi-castiglione-del-lago",
+      "name": "Egle Danesi",
+      "age": 98,
+      "town": "Castiglione del Lago",
+      "region": "Umbria",
+      "tribute": [
+        "Egle Danesi, 98, lived in Castiglione del Lago in Umbria. She is in our thoughts today."
+      ],
+      "sources": [
+        { "label": "Fanpage (Italian)", "url": "https://www.fanpage.it/attualita/morte-in-casa-a-castiglione-del-lago-spunta-lipotesi-del-duplice-omicidio-per-egle-e-la-sua-badante-alicia/" }
+      ]
+    },
+    {
+      "slug": "alicia-poswiata-castiglione-del-lago",
+      "name": "Alicia Poswiata",
+      "age": 62,
+      "town": "Castiglione del Lago",
+      "region": "Umbria",
+      "tribute": [
+        "Alicia Poswiata, 62, lived in Castiglione del Lago in Umbria. For more than five years she looked after the woman she lived with, and neighbours remember her as very attentive and caring.",
+        "She is in our thoughts today."
+      ],
+      "example": "Caring for another person with attention, day after day, is a quiet kind of love, and her life shows how much it means.",
+      "sources": [
+        { "label": "Fanpage (Italian)", "url": "https://www.fanpage.it/attualita/morte-in-casa-a-castiglione-del-lago-spunta-lipotesi-del-duplice-omicidio-per-egle-e-la-sua-badante-alicia/" },
+        { "label": "BreveNews (Italian)", "url": "https://www.brevenews.com/2026/12/29/due-donne-trovate-morte-in-casa-a-castiglione-del-lago-una-aveva-un-cuscino-sul-volto-porta-chiusa-dallinterno/" }
+      ]
+    },
+    {
+      "slug": "woman-from-quartu-santelena",
+      "name": "A woman from Quartu Sant'Elena",
+      "age": 59,
+      "town": "Quartu Sant'Elena",
+      "region": "Sardinia",
+      "tribute": [
+        "A woman from Quartu Sant'Elena, aged 59, is in our thoughts today."
+      ],
+      "sources": [
+        { "label": "Cagliari News (Italian)", "url": "https://cagliarinews.it/cronaca/quartu-morta-donna-59-anni-28-dicembre-2026/" }
+      ]
+    }
+  ]
+}

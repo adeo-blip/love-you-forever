@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-30",
+  "title": "Five women we remember with love",
+  "intro": "Today we remember five women from Emilia-Romagna, Veneto, Umbria and Calabria. Their tributes use only what trusted sources have shared, and we keep their names in the light with gratitude.",
+  "women": [
+    {
+      "slug": "lethicia-aline-willians-bologna",
+      "name": "Lethicia Aline Willians",
+      "age": 22,
+      "town": "Bologna",
+      "region": "Emilia-Romagna",
+      "tribute": [
+        "Lethicia Aline Willians, 22, came from Brazil and lived in Bologna. A friend remembers her as a very happy young woman.",
+        "She is in our thoughts today."
+      ],
+      "sources": [
+        { "label": "Il Resto del Carlino (Italian)", "url": "https://www.ilrestodelcarlino.it/bologna/cronaca/omicidio-ragazza-bjf4tr22" },
+        { "label": "Dire (Italian)", "url": "https://www.dire.it/29-12-2026/1303845-ragazza-trovata-morta-a-bologna-il-corpo-e-carbonizzato/" }
+      ]
+    },
+    {
+      "slug": "mariam-bouchakoul-ponso",
+      "name": "Mariam Bouchakoul",
+      "age": null,
+      "town": "Ponso",
+      "region": "Veneto",
+      "tribute": [
+        "Mariam Bouchakoul lived in Ponso with her family. After finishing school she started working in Castelguglielmo, and her days were shared between the two places.",
+        "The mayor of her town remembered her as gentle, well settled in the community and happy with her work. She is in our thoughts today."
+      ],
+      "sources": [
+        { "label": "The Social Post (Italian)", "url": "https://www.thesocialpost.it/2026/12/30/terribile-incidente-nella-notte-e-morta-a-21-anni-dinamica-atroce-chi-e-la-vittima/" }
+      ]
+    },
+    {
+      "slug": "eleonora-lanini-mestre",
+      "name": "Eleonora Lanini",
+      "age": 27,
+      "town": "Mestre",
+      "region": "Veneto",
+      "tribute": [
+        "Eleonora Lanini, 27, came from Mestre near Venice. She had graduated in medicine at the university in Chieti.",
+        "She is in our thoughts today."
+      ],
+      "sources": [
+        { "label": "Il Gazzettino (Italian)", "url": "https://www.ilgazzettino.it/nordest/venezia/eleonora_lanini_morta_27_anni_escursionista_mestre-9977035.html" },
+        { "label": "Chieti Today (Italian)", "url": "https://www.chietitoday.it/cronaca/eleonora-lanini-escursionista-morta-laureata-medicina-chieti.html" }
+      ]
+    },
+    {
+      "slug": "woman-from-foligno",
+      "name": "A woman from Foligno",
+      "age": 48,
+      "town": "Foligno",
+      "region": "Umbria",
+      "tribute": [
+        "A woman from Foligno, aged 48, is in our thoughts today."
+      ],
+      "sources": [
+        { "label": "Umbria Cronaca (Italian)", "url": "https://www.umbriacronaca.it/2026/12/29/foligno-ore-di-angoscia-e-poi-il-tragico-epilogo-48enne-trovata-morta-in-un-fosso/" },
+        { "label": "ANSA (Italian)", "url": "https://ansa.it/sito/notizie/cronaca/2026/12/29/donna-trovata-morta-in-un-fosso-a-foligno_3891c7b5-da09-48a3-b5d1-d11b73379791.html" }
+      ]
+    },
+    {
+      "slug": "woman-from-nocera-terinese",
+      "name": "A woman from Nocera Terinese",
+      "age": null,
+      "town": "Nocera Terinese",
+      "region": "Calabria",
+      "tribute": [
+        "An elderly woman from Nocera Terinese is in our thoughts today."
+      ],
+      "sources": [
+        { "label": "Calabria News 24 (Italian)", "url": "https://www.calabrianews24.com/news/6346935814/nocera-terinese-donna-muore-nellincendio-di-casa" },
+        { "label": "ANSA (Italian)", "url": "https://www.ansa.it/calabria/notizie/2026/12/29/incendio-in-appartamento-nel-catanzarese-morta-una-donna_a09991ce-edce-481a-8e69-3ae41b2b3740.html" }
+      ]
+    }
+  ]
+}
