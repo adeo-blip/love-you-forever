@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-01",
+  "title": "Three women we remember with love",
+  "intro": "Today we remember three women from Puglia, Lombardy and Lazio. We share only what trusted sources have made public, and we keep them in the light with gratitude.",
+  "women": [
+    {
+      "slug": "vincenza-luiso-cassano-delle-murge",
+      "name": "Vincenza Luiso",
+      "age": 80,
+      "town": "Cassano delle Murge",
+      "region": "Puglia",
+      "tribute": [
+        "Vincenza Luiso, 80, lived in Cassano delle Murge, in the province of Bari.",
+        "She is in our thoughts today."
+      ],
+      "sources": [
+        { "label": "Telebari (Italian)", "url": "https://www.telebari.it/cronaca/275918-donna-di-80-anni-trovata-morta-a-cassano-uccisa-a-martellate-il-marito-ha-confessato.html" },
+        { "label": "TRM (Italian)", "url": "https://www.trmtv.it/cronaca/2026_12_31/598668.html" }
+      ]
+    },
+    {
+      "slug": "woman-from-ronco-briantino",
+      "name": "A woman from Ronco Briantino",
+      "age": 77,
+      "town": "Ronco Briantino",
+      "region": "Lombardy",
+      "tribute": [
+        "A woman of 77 from Ronco Briantino, in the province of Lecco, is in our thoughts today."
+      ],
+      "sources": [
+        { "label": "Il Giorno (Italian)", "url": "https://www.ilgiorno.it/lecco/cronaca/cernusco-lombardone-incidente-donna-morta-ohbh72h3" },
+        { "label": "Lecco Notizie (Italian)", "url": "https://lecconotizie.com/cronaca/merate-cronaca/drammatico-incidente-a-cernusco-77enne-morta-dopo-essere-stata-investita-da-unauto/" }
+      ]
+    },
+    {
+      "slug": "woman-from-vallecorsa",
+      "name": "A woman from Vallecorsa",
+      "age": null,
+      "town": "Vallecorsa",
+      "region": "Lazio",
+      "tribute": [
+        "A woman from Vallecorsa, in the province of Frosinone, is in our thoughts today."
+      ],
+      "sources": [
+        { "label": "Fanpage (Italian)", "url": "https://www.fanpage.it/roma/incidente-a-vallecorsa-auto-finisce-contro-un-muretto-morta-una-donna-di-84-anni/" },
+        { "label": "Lazio TV (Italian)", "url": "https://laziotv.it/vallecorsa/esce-di-strada-con-lauto-muore-donna-di-84-anni" }
+      ]
+    }
+  ]
+}
