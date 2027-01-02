@@ -1,0 +1,59 @@
+{
+  "date": "2027-01-02",
+  "title": "Four women we remember with love",
+  "intro": "Today we remember four women from Tuscany, Sardinia, Calabria and Florence. Their tributes use only what trusted sources have shared, and we keep their names in the light with gratitude.",
+  "women": [
+    {
+      "slug": "francesca-de-maio-stazzema",
+      "name": "Francesca De Maio",
+      "age": 79,
+      "town": "Stazzema",
+      "region": "Tuscany",
+      "tribute": [
+        "Francesca De Maio, 79, was born in Great Britain and lived in Milan. She is in our thoughts today."
+      ],
+      "sources": [
+        { "label": "Versilia Today (Italian)", "url": "https://www.versiliatoday.it/2027/01/01/dramma-sulle-apuane-morta-anche-la-donna-sono-due-le-vittime-a-stazzema/" }
+      ]
+    },
+    {
+      "slug": "valeria-carta-genneruxi",
+      "name": "Valeria Carta",
+      "age": 48,
+      "town": "Genneruxi, Cagliari",
+      "region": "Sardinia",
+      "tribute": [
+        "Valeria Carta, 48, lived in Genneruxi, in Cagliari, and worked as a bank employee. She is in our thoughts today."
+      ],
+      "sources": [
+        { "label": "Vistanet (Italian)", "url": "https://www.vistanet.it/cagliari/2027/01/02/silvia-e-valeria-due-donne-due-vite-spezzate-un-natale-e-un-capodanno-di-sangue-la-sardegna-piange-le-sue-vittime/" }
+      ]
+    },
+    {
+      "slug": "kendall-gaia-firenze",
+      "name": "Kendall Gaia",
+      "age": 32,
+      "town": "Florence",
+      "region": "Tuscany",
+      "tribute": [
+        "Kendall Gaia, 32, was of Peruvian origin and very active on social media. She is in our thoughts today."
+      ],
+      "sources": [
+        { "label": "Il Meridiano News (Italian)", "url": "https://www.ilmeridianonews.it/2027/01/kendall-trovata-morta-sotto-un-furgone-a-32-anni-lipotesi-e-che-sia-stata-picchiata-e-strangolata/" }
+      ]
+    },
+    {
+      "slug": "a-woman-from-montalto-uffugo",
+      "name": "A woman from Montalto Uffugo",
+      "age": null,
+      "town": "Montalto Uffugo",
+      "region": "Calabria",
+      "tribute": [
+        "A woman from Montalto Uffugo, who is in our thoughts today."
+      ],
+      "sources": [
+        { "label": "Corriere della Calabria (Italian)", "url": "https://www.corrieredellacalabria.it/2027/01/01/incidente-a-montalto-uffugo-muore-una-donna-ferita-la-figlia/" }
+      ]
+    }
+  ]
+}
